@@ -1,0 +1,65 @@
+/* Estilos generales*/
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/*Fondo*/
+body {
+    background-color: #1a1a2e; /*gris oscuro*/
+    display: flex; /*modo flexible, elementos uno al lado del otro*/
+    justify-content: center; /*centrar horizontalmente*/
+    align-items: center; /*centrar verticalmente*/
+    min-height: 100vh; /*altura mínima de toda la pantalla*/
+    padding: 20px; /*espacio alrededor para separar de los bordes*/
+}
+/*Contenedor principal*/
+main {
+background-color: #16213e; /*azul oscuro*/
+border-radius: 16px; /*esquinas redondeadas*/
+padding: 40px; /*espacio interno alrededor del contenido*/
+max-width: 500px; /*ancho máximo*/
+width: 100%; /*ocupa el 100% del ancho disponible hasta llegar a 500px en este caso*/
+text-align: center;
+box-shadow: 0 20px 60px rgba(0,0,0,0.5); /*sobra alrededor del box*/
+}
+/*Título*/
+h1 {
+    font-size: 1.8rem;/*tamaño de la letra 1rem = 16px 1.8rem = 28.8px rem se adapta si cambio el zoom*/
+    margin-bottom: 20px; /*espacio de 20 pixeles*/
+    color: #a29bfe; /*morado claro*/
+}
+fieldset {
+    border: none; /*elimina (none) el borde por defecto de la etioqueta fieldse*/
+}
+/**/
+#numero {
+    font-size: 5rem;
+    font-weight: bold;
+    color: #eee;
+    margin: 20px 0;
+    transition: color 0.3s ease;
+}
+/*Estilo de los botones*/
+#btnIncrementar, #btnDecrementar {
+    background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    margin: 10px;
+    font-size: 1.2rem;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+/**/
+#btnIncrementar:hover, #btnDecrementar:hover {
+    background: linear-gradient(135deg, #5a4bd1, #8b7df2);
+    transform:scale(1.02);
+}
+/**/
+#btnIncrementar:active, #btnDecrementar:active {
+    transform: scale(0.98);
+}
